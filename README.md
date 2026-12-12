@@ -16,9 +16,13 @@ Dự án thực nghiệm thuộc học phần **Thiết kế và Phân tích Thu
 ├── millerrabin_raw.csv             # Dữ liệu đo đạc thô (675 lượt chạy: 9 bậc x 3 kịch bản x 5 mẫu x 5 lần lặp)
 ├── plot_time_complexity.png        # Đồ thị thời gian thực thi trung bình (ms) theo kích thước đầu vào
 ├── plot_operations_complexity.png  # Đồ thị số phép nhân mô-đun cơ bản (MulMod) theo kích thước đầu vào
-└── tests/                          # Thư mục chứa 28 tệp dữ liệu đầu vào (sinh tự động với seed = 42)
-    ├── correctness.txt             # 10 trường hợp biên, hợp số, số nguyên tố và số Carmichael (561, 1729, 8911)
-    └── test_d<3..19>_<scenario>.txt # 27 tệp đánh giá hiệu năng (best, random, worst) từ 3 đến 19 chữ số
+├── tests/                          # Thư mục chứa 28 tệp dữ liệu đầu vào (sinh tự động với seed = 42)
+│   ├── correctness.txt             # 10 trường hợp biên, hợp số, số nguyên tố và số Carmichael (561, 1729, 8911)
+│   └── test_d<3..19>_<scenario>.txt # 27 tệp đánh giá hiệu năng (best, random, worst) từ 3 đến 19 chữ số
+└── bailuyentap/                    # 3 bài giải thuật luyện tập mở rộng (đối chiếu Sàng nguyên tố & Miller-Rabin)
+    ├── leetcode204.cpp             # LeetCode 204: Đếm số nguyên tố < n (Sàng Eratosthenes cơ bản)
+    ├── spoj_primegenerator.cpp     # SPOJ PRIME1: Liệt kê số nguyên tố trên đoạn [m, n] (Segmented Sieve)
+    └── spoj_primeornot.cpp         # SPOJ PON: Kiểm tra số nguyên tố lớn đến 2^63 - 1 (Miller-Rabin tất định)
 ```
 
 ---
